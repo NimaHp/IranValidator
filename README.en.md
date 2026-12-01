@@ -124,19 +124,19 @@ Detailed guide: [Localization Documentation](docs/localization.en.md).
 
 ## Performance Benchmarks
 
-Measured using **BenchmarkDotNet (MediumRun)** on GitHub Actions (ubuntu-latest) running .NET <!-- bench-dotnet -->`10.0.14`<!-- /bench-dotnet --> (BenchmarkDotNet <!-- bench-bdn -->`v0.14.0`<!-- /bench-bdn -->). Lower values represent better performance.
+Measured using **BenchmarkDotNet (MediumRun)** on GitHub Actions (ubuntu-latest) running .NET <!-- bench-dotnet -->`10.0.15`<!-- /bench-dotnet --> (BenchmarkDotNet <!-- bench-bdn -->`v0.14.0`<!-- /bench-bdn -->). Lower values represent better performance.
 
 ### Execution Time (ns)
 
 <!-- bench-table:summary-time -->
 | Validator | IranValidator | Persian.Plus | DNTPersianUtils |
 | :--- | :--- | :--- | :--- |
-| National Code | 14.16 | 71.86 | 69.77 |
-| Company ID | 15.49 | 150.44 | 72.74 |
-| Mobile | 12.04 | 47.13 | 59.97 |
-| Postal Code | 5.65 | 35.21 | 55.05 |
-| Card Number | 25.33 | 248.39 | 190.74 |
-| IBAN | 95.43 | 167.88 | 125.69 |
+| National Code | 19.91 | 112.96 | 89.49 |
+| Company ID | 21.57 | 219.15 | 97.28 |
+| Mobile | 20.31 | 68.19 | 87.42 |
+| Postal Code | 10.49 | 51.54 | 81.54 |
+| Card Number | 37.04 | 322.66 | 284.88 |
+| IBAN | 122.89 | 229.18 | 163.63 |
 <!-- /bench-table:summary-time -->
 
 ### Memory Allocation (Bytes)
@@ -145,11 +145,11 @@ Measured using **BenchmarkDotNet (MediumRun)** on GitHub Actions (ubuntu-latest)
 | Validator | IranValidator | Persian.Plus | DNTPersianUtils |
 | :--- | :--- | :--- | :--- |
 | National Code | 0 | 0 | 192 |
-| Company ID | 0 | 119 | 0 |
-| Mobile | 0 | 0 | 96 |
-| Postal Code | 0 | 0 | 80 |
-| Card Number | 0 | 0 | 344 |
-| IBAN | 0 | 0 | 134 |
+| Company ID | 0 | 0 | 192 |
+| Mobile | 0 | 0 | 63 |
+| Postal Code | 0 | 0 | 0 |
+| Card Number | 0 | 45173 | 0 |
+| IBAN | 0 | 0 | 0 |
 <!-- /bench-table:summary-alloc -->
 
 **Key Takeaways:**

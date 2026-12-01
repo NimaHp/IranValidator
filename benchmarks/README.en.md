@@ -16,9 +16,9 @@ Automated benchmark checks run monthly in CI to detect potential performance reg
 
 ## Methodology
 
-* **Environment:** GitHub Actions runner (ubuntu-latest — 2 vCPU / 7 GB RAM) · **.NET SDK:** <!-- bench-dotnet -->`10.0.14`<!-- /bench-dotnet --> · **BenchmarkDotNet:** <!-- bench-bdn -->`v0.14.0`<!-- /bench-bdn -->
+* **Environment:** GitHub Actions runner (ubuntu-latest — 2 vCPU / 7 GB RAM) · **.NET SDK:** <!-- bench-dotnet -->`10.0.15`<!-- /bench-dotnet --> · **BenchmarkDotNet:** <!-- bench-bdn -->`v0.14.0`<!-- /bench-bdn -->
 * **Job Profile:** MediumRun (15 iterations, 10 warmups, 2 launches) with MemoryDiagnoser enabled.
-* **Execution Date:** <!-- bench-date -->`2026-11-01`<!-- /bench-date -->
+* **Execution Date:** <!-- bench-date -->`2026-12-01`<!-- /bench-date -->
 * **Validation Consistency:** All test cases use valid inputs verified across all libraries to ensure fair execution comparison.
 * **Return Type Distinction:** Competitor libraries return a simple bool, whereas IranValidator returns a structured ValidationResult struct without incurring memory allocations.
 
@@ -35,26 +35,26 @@ Automated benchmark checks run monthly in CI to detect potential performance reg
 <!-- bench-table:overloads -->
 | Method | Mean | Allocated |
 |---|---|---|
-| ValidateNationalCodeString | 13.68 ns | 0 B |
-| ValidateNationalCodeSpan | 70.25 ns | 48 B |
-| ValidateCompanyIdString | 14.70 ns | 0 B |
-| ValidateCompanyIdSpan | 73.31 ns | 0 B |
-| ValidateEconomicCodeString | 15.91 ns | 0 B |
-| ValidateEconomicCodeSpan | 75.50 ns | 0 B |
-| ValidateMobileString | 11.98 ns | 0 B |
-| ValidateMobileSpan | 68.37 ns | 0 B |
-| ValidateTelephoneString | 10.64 ns | 0 B |
-| ValidateTelephoneSpan | 66.90 ns | 48 B |
-| ValidatePostalCodeString | 5.59 ns | 0 B |
-| ValidatePostalCodeSpan | 61.52 ns | 0 B |
-| ValidateCardNumberString | 25.69 ns | 0 B |
-| ValidateCardNumberSpan | 90.24 ns | 0 B |
-| ValidatePassportString | 7.70 ns | 0 B |
-| ValidatePassportSpan | 65.19 ns | 0 B |
-| ValidateVehiclePlateString | 9.58 ns | 0 B |
-| ValidateVehiclePlateSpan | 61.07 ns | 0 B |
-| ValidateIbanString | 97.23 ns | 0 B |
-| ValidateIbanSpan | 176.96 ns | 0 B |
+| ValidateNationalCodeString | 19.93 ns | 0 B |
+| ValidateNationalCodeSpan | 96.48 ns | 0 B |
+| ValidateCompanyIdString | 21.42 ns | 0 B |
+| ValidateCompanyIdSpan | 100.66 ns | 0 B |
+| ValidateEconomicCodeString | 23.00 ns | 0 B |
+| ValidateEconomicCodeSpan | 102.97 ns | 0 B |
+| ValidateMobileString | 20.20 ns | 0 B |
+| ValidateMobileSpan | 96.96 ns | 0 B |
+| ValidateTelephoneString | 18.31 ns | 0 B |
+| ValidateTelephoneSpan | 93.97 ns | 0 B |
+| ValidatePostalCodeString | 10.44 ns | 0 B |
+| ValidatePostalCodeSpan | 83.03 ns | 0 B |
+| ValidateCardNumberString | 36.70 ns | 0 B |
+| ValidateCardNumberSpan | 123.17 ns | 0 B |
+| ValidatePassportString | 13.36 ns | 0 B |
+| ValidatePassportSpan | 87.81 ns | 0 B |
+| ValidateVehiclePlateString | 14.12 ns | 0 B |
+| ValidateVehiclePlateSpan | 82.00 ns | 0 B |
+| ValidateIbanString | 124.06 ns | 0 B |
+| ValidateIbanSpan | 237.94 ns | 37364 B |
 <!-- /bench-table:overloads --> |  |  |
 
 **Insights:**
@@ -67,24 +67,24 @@ Automated benchmark checks run monthly in CI to detect potential performance reg
 <!-- bench-table:vs-rivals -->
 | Method | Mean | Allocated |
 |---|---|---|
-| ValidateNationalCodeIranValidator | 14.16 ns | 0 B |
-| ValidateNationalCodePersianPlus | 71.86 ns | 0 B |
-| ValidateNationalCodeDntPersianUtils | 69.77 ns | 192 B |
-| ValidateCompanyIdIranValidator | 15.49 ns | 0 B |
-| ValidateCompanyIdPersianPlus | 150.44 ns | 119 B |
-| ValidateCompanyIdDntPersianUtils | 72.74 ns | 0 B |
-| ValidateMobileIranValidator | 12.04 ns | 0 B |
-| ValidateMobilePersianPlus | 47.13 ns | 0 B |
-| ValidateMobileDntPersianUtils | 59.97 ns | 96 B |
-| ValidatePostalCodeIranValidator | 5.65 ns | 0 B |
-| ValidatePostalCodePersianPlus | 35.21 ns | 0 B |
-| ValidatePostalCodeDntPersianUtils | 55.05 ns | 80 B |
-| ValidateCardNumberIranValidator | 25.33 ns | 0 B |
-| ValidateCardNumberPersianPlus | 248.39 ns | 0 B |
-| ValidateCardNumberDntPersianUtils | 190.74 ns | 344 B |
-| ValidateIbanIranValidator | 95.43 ns | 0 B |
-| ValidateIbanPersianPlus | 167.88 ns | 0 B |
-| ValidateIbanDntPersianUtils | 125.69 ns | 134 B |
+| ValidateNationalCodeIranValidator | 19.91 ns | 0 B |
+| ValidateNationalCodePersianPlus | 112.96 ns | 0 B |
+| ValidateNationalCodeDntPersianUtils | 89.49 ns | 192 B |
+| ValidateCompanyIdIranValidator | 21.57 ns | 0 B |
+| ValidateCompanyIdPersianPlus | 219.15 ns | 0 B |
+| ValidateCompanyIdDntPersianUtils | 97.28 ns | 192 B |
+| ValidateMobileIranValidator | 20.31 ns | 0 B |
+| ValidateMobilePersianPlus | 68.19 ns | 0 B |
+| ValidateMobileDntPersianUtils | 87.42 ns | 63 B |
+| ValidatePostalCodeIranValidator | 10.49 ns | 0 B |
+| ValidatePostalCodePersianPlus | 51.54 ns | 0 B |
+| ValidatePostalCodeDntPersianUtils | 81.54 ns | 0 B |
+| ValidateCardNumberIranValidator | 37.04 ns | 0 B |
+| ValidateCardNumberPersianPlus | 322.66 ns | 45173 B |
+| ValidateCardNumberDntPersianUtils | 284.88 ns | 0 B |
+| ValidateIbanIranValidator | 122.89 ns | 0 B |
+| ValidateIbanPersianPlus | 229.18 ns | 0 B |
+| ValidateIbanDntPersianUtils | 163.63 ns | 0 B |
 <!-- /bench-table:vs-rivals --> |  |  |
 
 **Key Takeaways:**
@@ -99,12 +99,12 @@ Automated benchmark checks run monthly in CI to detect potential performance reg
 <!-- bench-table:regex -->
 | Implementation | Mean |
 |---|---|
-| Hand-rolled span (mobile) | 12.13 ns |
-| `Regex` compiled | 15.91 ns |
-| `GeneratedRegex` | 12.64 ns |
-| Hand-rolled span (postal) | 5.57 ns |
-| `Regex` compiled | 16.03 ns |
-| `GeneratedRegex` | 12.57 ns |
+| Hand-rolled span (mobile) | 20.86 ns |
+| `Regex` compiled | 19.58 ns |
+| `GeneratedRegex` | 15.43 ns |
+| Hand-rolled span (postal) | 10.57 ns |
+| `Regex` compiled | 19.67 ns |
+| `GeneratedRegex` | 15.39 ns |
 <!-- /bench-table:regex --> |  |
 
 Direct span parsing outperforms both .NET 10 compiled and generated regular expressions by **1.6–2.4×** — regex pays per-call startup overhead even with pooled runners.

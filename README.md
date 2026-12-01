@@ -185,7 +185,7 @@ IranDataAnnotationsLocalization.Configure(options =>
 
 ## بنچمارک و کارایی
 
-اندازه‌گیری‌شده توسط **BenchmarkDotNet (MediumRun)** روی محیط GitHub Actions (ubuntu-latest) و دات‌نت <!-- bench-dotnet -->`10.0.14`<!-- /bench-dotnet --> (نسخهٔ BenchmarkDotNet: <!-- bench-bdn -->`v0.14.0`<!-- /bench-bdn -->). مقادیر کمتر نشان‌دهنده عملکرد بهتر هستند.
+اندازه‌گیری‌شده توسط **BenchmarkDotNet (MediumRun)** روی محیط GitHub Actions (ubuntu-latest) و دات‌نت <!-- bench-dotnet -->`10.0.15`<!-- /bench-dotnet --> (نسخهٔ BenchmarkDotNet: <!-- bench-bdn -->`v0.14.0`<!-- /bench-bdn -->). مقادیر کمتر نشان‌دهنده عملکرد بهتر هستند.
 
 ### زمان اجرا (نانوثانیه)
 
@@ -195,12 +195,12 @@ IranDataAnnotationsLocalization.Configure(options =>
 <tr><th>اعتبارسنج</th><th>IranValidator</th><th>Persian.Plus</th><th>DNTPersianUtils</th></tr>
 </thead>
 <tbody>
-<tr><td>کد ملی</td><td>14.16</td><td>71.86</td><td>69.77</td></tr>
-<tr><td>شناسه شرکت</td><td>15.49</td><td>150.44</td><td>72.74</td></tr>
-<tr><td>موبایل</td><td>12.04</td><td>47.13</td><td>59.97</td></tr>
-<tr><td>کد پستی</td><td>5.65</td><td>35.21</td><td>55.05</td></tr>
-<tr><td>کارت بانکی</td><td>25.33</td><td>248.39</td><td>190.74</td></tr>
-<tr><td>شبا</td><td>95.43</td><td>167.88</td><td>125.69</td></tr>
+<tr><td>کد ملی</td><td>19.91</td><td>112.96</td><td>89.49</td></tr>
+<tr><td>شناسه شرکت</td><td>21.57</td><td>219.15</td><td>97.28</td></tr>
+<tr><td>موبایل</td><td>20.31</td><td>68.19</td><td>87.42</td></tr>
+<tr><td>کد پستی</td><td>10.49</td><td>51.54</td><td>81.54</td></tr>
+<tr><td>کارت بانکی</td><td>37.04</td><td>322.66</td><td>284.88</td></tr>
+<tr><td>شبا</td><td>122.89</td><td>229.18</td><td>163.63</td></tr>
 </tbody>
 </table>
 <!-- /bench-table:summary-time -->
@@ -214,11 +214,11 @@ IranDataAnnotationsLocalization.Configure(options =>
 </thead>
 <tbody>
 <tr><td>کد ملی</td><td>0</td><td>0</td><td>192</td></tr>
-<tr><td>شناسه شرکت</td><td>0</td><td>119</td><td>0</td></tr>
-<tr><td>موبایل</td><td>0</td><td>0</td><td>96</td></tr>
-<tr><td>کد پستی</td><td>0</td><td>0</td><td>80</td></tr>
-<tr><td>کارت بانکی</td><td>0</td><td>0</td><td>344</td></tr>
-<tr><td>شبا</td><td>0</td><td>0</td><td>134</td></tr>
+<tr><td>شناسه شرکت</td><td>0</td><td>0</td><td>192</td></tr>
+<tr><td>موبایل</td><td>0</td><td>0</td><td>63</td></tr>
+<tr><td>کد پستی</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>کارت بانکی</td><td>0</td><td>45173</td><td>0</td></tr>
+<tr><td>شبا</td><td>0</td><td>0</td><td>0</td></tr>
 </tbody>
 </table>
 <!-- /bench-table:summary-alloc -->

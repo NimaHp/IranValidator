@@ -16,9 +16,9 @@
 
 ## شرایط اندازه‌گیری
 
-* **سخت‌افزار اجرای آزمون:** سیستم GitHub Actions (محیط ubuntu-latest — شامل 2vCPU / 7GB RAM) · **دات‌نت:** <!-- bench-dotnet -->`10.0.14`<!-- /bench-dotnet --> · **ابزار:** <!-- bench-bdn -->`v0.14.0`<!-- /bench-bdn -->
+* **سخت‌افزار اجرای آزمون:** سیستم GitHub Actions (محیط ubuntu-latest — شامل 2vCPU / 7GB RAM) · **دات‌نت:** <!-- bench-dotnet -->`10.0.15`<!-- /bench-dotnet --> · **ابزار:** <!-- bench-bdn -->`v0.14.0`<!-- /bench-bdn -->
 * **پروفایل اجرای بنچمارک:** MediumRun (۱۵ تکرار، ۱۰ اجرای اولیه، ۲ اجرای نهایی) همراه با MemoryDiagnoser.
-* **تاریخ سنجش:** <!-- bench-date -->`2026-11-01`<!-- /bench-date -->
+* **تاریخ سنجش:** <!-- bench-date -->`2026-12-01`<!-- /bench-date -->
 * **برابری شرایط آزمون:** تمامی ورودی‌ها کاملاً معتبر بوده و صحت آن‌ها در هر سه کتابخانه تایید شده است.
 * **تفاوت در نوع خروجی:** کتابخانه‌های دیگر صرفاً یک bool برمی‌گردانند، در حالی که IranValidator خروجی ساختاریافته ValidationResult را بدون تخصیص حافظه ارائه می‌دهد.
 
@@ -42,26 +42,26 @@
 <tr><th>متد</th><th>میانگین زمان اجرا</th><th>حافظه تخصیص‌یافته</th></tr>
 </thead>
 <tbody>
-<tr><td>ValidateNationalCodeString</td><td>13.68 ns</td><td>0 B</td></tr>
-<tr><td>ValidateNationalCodeSpan</td><td>70.25 ns</td><td>48 B</td></tr>
-<tr><td>ValidateCompanyIdString</td><td>14.70 ns</td><td>0 B</td></tr>
-<tr><td>ValidateCompanyIdSpan</td><td>73.31 ns</td><td>0 B</td></tr>
-<tr><td>ValidateEconomicCodeString</td><td>15.91 ns</td><td>0 B</td></tr>
-<tr><td>ValidateEconomicCodeSpan</td><td>75.50 ns</td><td>0 B</td></tr>
-<tr><td>ValidateMobileString</td><td>11.98 ns</td><td>0 B</td></tr>
-<tr><td>ValidateMobileSpan</td><td>68.37 ns</td><td>0 B</td></tr>
-<tr><td>ValidateTelephoneString</td><td>10.64 ns</td><td>0 B</td></tr>
-<tr><td>ValidateTelephoneSpan</td><td>66.90 ns</td><td>48 B</td></tr>
-<tr><td>ValidatePostalCodeString</td><td>5.59 ns</td><td>0 B</td></tr>
-<tr><td>ValidatePostalCodeSpan</td><td>61.52 ns</td><td>0 B</td></tr>
-<tr><td>ValidateCardNumberString</td><td>25.69 ns</td><td>0 B</td></tr>
-<tr><td>ValidateCardNumberSpan</td><td>90.24 ns</td><td>0 B</td></tr>
-<tr><td>ValidatePassportString</td><td>7.70 ns</td><td>0 B</td></tr>
-<tr><td>ValidatePassportSpan</td><td>65.19 ns</td><td>0 B</td></tr>
-<tr><td>ValidateVehiclePlateString</td><td>9.58 ns</td><td>0 B</td></tr>
-<tr><td>ValidateVehiclePlateSpan</td><td>61.07 ns</td><td>0 B</td></tr>
-<tr><td>ValidateIbanString</td><td>97.23 ns</td><td>0 B</td></tr>
-<tr><td>ValidateIbanSpan</td><td>176.96 ns</td><td>0 B</td></tr>
+<tr><td>ValidateNationalCodeString</td><td>19.93 ns</td><td>0 B</td></tr>
+<tr><td>ValidateNationalCodeSpan</td><td>96.48 ns</td><td>0 B</td></tr>
+<tr><td>ValidateCompanyIdString</td><td>21.42 ns</td><td>0 B</td></tr>
+<tr><td>ValidateCompanyIdSpan</td><td>100.66 ns</td><td>0 B</td></tr>
+<tr><td>ValidateEconomicCodeString</td><td>23.00 ns</td><td>0 B</td></tr>
+<tr><td>ValidateEconomicCodeSpan</td><td>102.97 ns</td><td>0 B</td></tr>
+<tr><td>ValidateMobileString</td><td>20.20 ns</td><td>0 B</td></tr>
+<tr><td>ValidateMobileSpan</td><td>96.96 ns</td><td>0 B</td></tr>
+<tr><td>ValidateTelephoneString</td><td>18.31 ns</td><td>0 B</td></tr>
+<tr><td>ValidateTelephoneSpan</td><td>93.97 ns</td><td>0 B</td></tr>
+<tr><td>ValidatePostalCodeString</td><td>10.44 ns</td><td>0 B</td></tr>
+<tr><td>ValidatePostalCodeSpan</td><td>83.03 ns</td><td>0 B</td></tr>
+<tr><td>ValidateCardNumberString</td><td>36.70 ns</td><td>0 B</td></tr>
+<tr><td>ValidateCardNumberSpan</td><td>123.17 ns</td><td>0 B</td></tr>
+<tr><td>ValidatePassportString</td><td>13.36 ns</td><td>0 B</td></tr>
+<tr><td>ValidatePassportSpan</td><td>87.81 ns</td><td>0 B</td></tr>
+<tr><td>ValidateVehiclePlateString</td><td>14.12 ns</td><td>0 B</td></tr>
+<tr><td>ValidateVehiclePlateSpan</td><td>82.00 ns</td><td>0 B</td></tr>
+<tr><td>ValidateIbanString</td><td>124.06 ns</td><td>0 B</td></tr>
+<tr><td>ValidateIbanSpan</td><td>237.94 ns</td><td>37364 B</td></tr>
 </tbody>
 </table>
 <!-- /bench-table:overloads -->
@@ -79,24 +79,24 @@
 <tr><th>متد</th><th>میانگین زمان اجرا</th><th>حافظه تخصیص‌یافته</th></tr>
 </thead>
 <tbody>
-<tr><td>ValidateNationalCodeIranValidator</td><td>14.16 ns</td><td>0 B</td></tr>
-<tr><td>ValidateNationalCodePersianPlus</td><td>71.86 ns</td><td>0 B</td></tr>
-<tr><td>ValidateNationalCodeDntPersianUtils</td><td>69.77 ns</td><td>192 B</td></tr>
-<tr><td>ValidateCompanyIdIranValidator</td><td>15.49 ns</td><td>0 B</td></tr>
-<tr><td>ValidateCompanyIdPersianPlus</td><td>150.44 ns</td><td>119 B</td></tr>
-<tr><td>ValidateCompanyIdDntPersianUtils</td><td>72.74 ns</td><td>0 B</td></tr>
-<tr><td>ValidateMobileIranValidator</td><td>12.04 ns</td><td>0 B</td></tr>
-<tr><td>ValidateMobilePersianPlus</td><td>47.13 ns</td><td>0 B</td></tr>
-<tr><td>ValidateMobileDntPersianUtils</td><td>59.97 ns</td><td>96 B</td></tr>
-<tr><td>ValidatePostalCodeIranValidator</td><td>5.65 ns</td><td>0 B</td></tr>
-<tr><td>ValidatePostalCodePersianPlus</td><td>35.21 ns</td><td>0 B</td></tr>
-<tr><td>ValidatePostalCodeDntPersianUtils</td><td>55.05 ns</td><td>80 B</td></tr>
-<tr><td>ValidateCardNumberIranValidator</td><td>25.33 ns</td><td>0 B</td></tr>
-<tr><td>ValidateCardNumberPersianPlus</td><td>248.39 ns</td><td>0 B</td></tr>
-<tr><td>ValidateCardNumberDntPersianUtils</td><td>190.74 ns</td><td>344 B</td></tr>
-<tr><td>ValidateIbanIranValidator</td><td>95.43 ns</td><td>0 B</td></tr>
-<tr><td>ValidateIbanPersianPlus</td><td>167.88 ns</td><td>0 B</td></tr>
-<tr><td>ValidateIbanDntPersianUtils</td><td>125.69 ns</td><td>134 B</td></tr>
+<tr><td>ValidateNationalCodeIranValidator</td><td>19.91 ns</td><td>0 B</td></tr>
+<tr><td>ValidateNationalCodePersianPlus</td><td>112.96 ns</td><td>0 B</td></tr>
+<tr><td>ValidateNationalCodeDntPersianUtils</td><td>89.49 ns</td><td>192 B</td></tr>
+<tr><td>ValidateCompanyIdIranValidator</td><td>21.57 ns</td><td>0 B</td></tr>
+<tr><td>ValidateCompanyIdPersianPlus</td><td>219.15 ns</td><td>0 B</td></tr>
+<tr><td>ValidateCompanyIdDntPersianUtils</td><td>97.28 ns</td><td>192 B</td></tr>
+<tr><td>ValidateMobileIranValidator</td><td>20.31 ns</td><td>0 B</td></tr>
+<tr><td>ValidateMobilePersianPlus</td><td>68.19 ns</td><td>0 B</td></tr>
+<tr><td>ValidateMobileDntPersianUtils</td><td>87.42 ns</td><td>63 B</td></tr>
+<tr><td>ValidatePostalCodeIranValidator</td><td>10.49 ns</td><td>0 B</td></tr>
+<tr><td>ValidatePostalCodePersianPlus</td><td>51.54 ns</td><td>0 B</td></tr>
+<tr><td>ValidatePostalCodeDntPersianUtils</td><td>81.54 ns</td><td>0 B</td></tr>
+<tr><td>ValidateCardNumberIranValidator</td><td>37.04 ns</td><td>0 B</td></tr>
+<tr><td>ValidateCardNumberPersianPlus</td><td>322.66 ns</td><td>45173 B</td></tr>
+<tr><td>ValidateCardNumberDntPersianUtils</td><td>284.88 ns</td><td>0 B</td></tr>
+<tr><td>ValidateIbanIranValidator</td><td>122.89 ns</td><td>0 B</td></tr>
+<tr><td>ValidateIbanPersianPlus</td><td>229.18 ns</td><td>0 B</td></tr>
+<tr><td>ValidateIbanDntPersianUtils</td><td>163.63 ns</td><td>0 B</td></tr>
 </tbody>
 </table>
 <!-- /bench-table:vs-rivals -->
@@ -116,12 +116,12 @@
 <tr><th>پیاده‌سازی</th><th>میانگین</th></tr>
 </thead>
 <tbody>
-<tr><td>پردازش مستقیم روی اسپن (موبایل)</td><td>12.13 ns</td></tr>
-<tr><td>کامپایل‌شده با رجکس</td><td>15.91 ns</td></tr>
-<tr><td>GeneratedRegex</td><td>12.64 ns</td></tr>
-<tr><td>پردازش مستقیم روی اسپن (کدپستی)</td><td>5.57 ns</td></tr>
-<tr><td>کامپایل‌شده با رجکس</td><td>16.03 ns</td></tr>
-<tr><td>GeneratedRegex</td><td>12.57 ns</td></tr>
+<tr><td>پردازش مستقیم روی اسپن (موبایل)</td><td>20.86 ns</td></tr>
+<tr><td>کامپایل‌شده با رجکس</td><td>19.58 ns</td></tr>
+<tr><td>GeneratedRegex</td><td>15.43 ns</td></tr>
+<tr><td>پردازش مستقیم روی اسپن (کدپستی)</td><td>10.57 ns</td></tr>
+<tr><td>کامپایل‌شده با رجکس</td><td>19.67 ns</td></tr>
+<tr><td>GeneratedRegex</td><td>15.39 ns</td></tr>
 </tbody>
 </table>
 <!-- /bench-table:regex -->
